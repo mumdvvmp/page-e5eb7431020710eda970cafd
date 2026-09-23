@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5cd9d9b7db6ae8b4ee511298",
+  "owner": "mumdvvmp",
+  "repo": "page-e5eb7431020710eda970cafd",
+  "title": "领航",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e5eb7431020710eda970cafd",
+      "a": "领航",
+      "b": "机场官网线路发布页",
+      "entity": "领航",
+      "brand": "领航",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ac5eddf1c764b3fc53ad3324f0040099cd4fdc7ec06d2955dd7022aaff32ea7e",
+      "content": {
+        "primary_entity": "领航",
+        "keyword1": "领航",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，并依照其文档导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "先锁定设备数量与流量需求，再来对比三档套餐。",
+          "AI_CLOSING_TITLE": "选对套餐再出发",
+          "AI_DESCRIPTION": "，面向需要稳定跨境线路的用户，提供基础版、旗舰版与团队版三档订阅。流量从每月 100GB 到 1000GB，设备支持从 3 台到 20 台，可按月或按年付费。旗舰版带 IPLC 专线与流媒体解锁，团队版支持定制路由。",
+          "AI_FAQ_ANSWER_1": "基础版含每月 100GB 流量、3 台设备；旗舰版 300GB、5 台设备并带 IPLC 专线；团队版 1000GB、20 台设备，支持定制路由。",
+          "AI_FAQ_ANSWER_2": "三档均支持按月付费，也提供按年付：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用可降低月均支出。",
+          "AI_FAQ_ANSWER_3": "先确认常用设备总数与高峰流量，再选择对应设备上限与流量档位；若需要流媒体或游戏加速，优先考虑旗舰版。",
+          "AI_FAQ_ANSWER_4": "客户端需按设备系统选择，具体适配列表以客户端文档说明为准，不同系统版本支持情况可能不同。",
+          "AI_FAQ_ANSWER_5": "联系购买渠道获取订阅链接，再将链接导入已安装的客户端，按客户端文档完成配置即可使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐的流量和设备数有什么区别？",
+          "AI_FAQ_QUESTION_2": "支持按月付费还是只能按年付？",
+          "AI_FAQ_QUESTION_3": "如何判断自己适合哪个套餐？",
+          "AI_FAQ_QUESTION_4": "哪些设备系统可以使用？",
+          "AI_FAQ_QUESTION_5": "订阅链接从哪里获取并配置？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "结合设备数量、流量档位与使用周期，快速匹配适合的订阅方案。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURE_TEXT_1": "100GB、300GB、1000GB 三档流量对应不同设备数，按需选择。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TEXT_2": "月付灵活、年付更省，基础版年付 ¥150，旗舰版 ¥350。",
+          "AI_FEATURE_TITLE_2": "订阅周期",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线与流媒体解锁，适合游戏和影音场景。",
+          "AI_FEATURE_TITLE_3": "进阶场景",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，通常只需三步。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "领航提供基础版、旗舰版、团队版三档订阅，覆盖 100GB 至 1000GB 月流量，支持 3 至 20 台设备。按月或按年付费，旗舰版带 IPLC 专线与流媒体解锁，团队版可定制路由。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选配",
+          "AI_HIGHLIGHT_1": "三档订阅覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "设备支持 3 台至 20 台",
+          "AI_HIGHLIGHT_3": "月付年付灵活切换",
+          "AI_PLANS_INTRO": "基础版 ¥15/月含 100GB 与 3 台设备，旗舰版 ¥35/月含 300GB 与 5 台设备，团队版 ¥85/月含 1000GB 与 20 台设备；年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，从基础版、旗舰版、团队版中选定订阅档位。",
+          "AI_STEP_TITLE_1": "选择订阅档位",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限与节点特性，确认是否满足流媒体或游戏加速需求。",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TEXT_3": "按设备系统选择客户端，并依照客户端文档导入订阅链接完成配置。",
+          "AI_STEP_TITLE_3": "配置客户端",
+          "AI_VISUAL_TITLE": "领航多档订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "aut520.com",
+    "host": "aut520.com"
+  },
+  "file_hashes": {
+    "index.html": "8e09176f5a57c84cbd9c07fdf5bd8d49a7d8b82ef3d52bcea6479bf3f07274b9",
+    "sitemap.xml": "0813ae85dd7bfc8a5155671cbe5067b3b4242efef9e14850adba21084a1bd96f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2c9820b6fece8b95899246c729a322bc71e141e5c0bcaa256e08f3c3258c3bc5",
+    "robots.txt": "9cb2a95feb5a7e8e725929ab7ed0f7b061d7dc64aea28f62c8210e475395d693",
+    "b63e5b3ed8901ca7d122c4184ae22075.txt": "8846594b6b9c29cf508ab6d10a6c3db3ae7df08fcde728e93aee6fb9c2f80bcd"
+  },
+  "revision": "b8b07be9afc3cf2ae48bb11d6b2097401c9cbf1b160e01d8b6099adf419869bb"
+}
